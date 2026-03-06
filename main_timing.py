@@ -68,7 +68,7 @@ _BOLD     = "\033[1m"
 # ─── Configuración por defecto ────────────────────────────────────────────────
 
 CAMERA_SRC   = 3              # USB2.0 camera → /dev/video3 (índice para CAP_V4L2)
-MODEL_PATH   = "models/yolo26.onnx"
+MODEL_PATH   = "models/yolov8n.cix"
 DB_PATH      = "data/carreras.db"
 CAPTURES_DIR = "data/captures"
 TARGET_FPS   = 30             # USB2.0 camera: máx 30 FPS @ 1080p MJPEG
