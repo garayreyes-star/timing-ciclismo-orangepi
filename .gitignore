@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Datos locales
+data/*.db
+data/*.db-shm
+data/*.db-wal
+data/captures/
+
+# Modelos grandes (binarios)
+models/*.onnx
+models/*.cix
+models/*.pt
+
+# Entorno virtual
+timing_env/
+venv/
+.env
